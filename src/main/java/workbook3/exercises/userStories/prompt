@@ -1,0 +1,37 @@
+Exercises — User Stories
+In this exercise you will convert requirements into User Stories. Remember some
+requirements may be broken down into more than one User Story (i.e. the
+requirement may affect different types of user experiences differently: admin vs
+customer).
+Your stories should be specific to the type of user who is using the application.
+You will notice that the requirements can be somewhat vague, but your user
+stories should not be vague. They should be specific to the needs of each user.
+Application: Hardware Store
+EXAMPLE
+Requirement:
+Display products list
+User Story:
+As a customer, I want to view a list of products, so that I
+can determine what I want to buy.
+EXERCISE 1
+Requirements:
+1. A customer should be able to search for a product
+2. A customer should be able to filter the products list
+3. A customer must be logged in to make a purchase
+4. A store owner should be able to add new products
+5. A store owner should be able to see a list of orders
+6. We should be able to remove a product
+7. We need to update product inventory
+8. We need to print a Order Pick List for each order in the store warehouse
+
+
+GITHUB EXERCISE once above is completed
+In this exercise you will create a GitHub project board for the Hardware Store
+user stories that you created earlier.
+Step 1 - Log into GitHub.com and create a new project board. Name the board
+Hardware Store Project.
+Step 2 - Add a new Testing column to the board
+Step 3 - Add a card for each of the User Stories that you created to the ToDo list
+(the stories that you created in the Module 2 exercise)
+Step 4 - Modify your User Story Cards to give them a description. Use the
+description field to explain the details of the story.

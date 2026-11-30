@@ -1,0 +1,40 @@
+EXERCISE 2
+Create a Java application named FormatDates. The application will get the
+current date and time and display that information in the following formats
+Remember: When creating a new Java project, create a new git repository and
+commit your changes often! Don’t forget to push to  github.com. Always create
+the Github repository before creating a new Java project.
+
+// display in GMT time
+09/05/2021
+2021-09-05
+September 5, 2021
+Sunday, Sep 5, 2021  10:02
+
+CHALLENGE
+// display in your local time zone
+5:02 on 05-Sep-2021
+
+You may find the following helpful:
+https://beginnersbook.com/2013/05/java-date-timezone/
+
+EXERCISE 3
+Create a Java application named SearchEngineLogger.
+Create a method to log the actions of the user. Write each user action to a file
+name logs.txt.
+Actions include:
+a. Launching the application
+b. Searching for a term
+c. Exiting the application
+In the main() method prompt the user for a search term that they wish to
+search.
+
+Example
+Enter a search term (X to exit):
+
+Example
+Entries in the logs.txt file should follow this format:
+2023-09-06 12:42:20 launch
+2023-09-06 12:42:45 search : How to use ChatGPT
+2023-09-06 12:43:51 search : How to forge a camp knife
+2023-09-06 12:45:32 exit

@@ -1,0 +1,9 @@
+EXERCISE 3
+Step 1
+Create a Java application named test-statistics.  Create an array of 10 test
+scores.  Print out the following statistics of your test scores: - - -
+average
+high score
+low score
+BONUS:  Calculate and display the median value (what is the difference between the
+average and the median).

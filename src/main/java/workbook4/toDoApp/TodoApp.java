@@ -135,8 +135,8 @@ public class TodoApp { // go over code
 }
 
     // example without scanner
-//    public static void main(String[] args) {
-//        // Warm-up: this main method tests your Task class. Do not change it.
+//    public static void Main(String[] args) {
+//        // Warm-up: this Main method tests your Task class. Do not change it.
 //        ArrayList<Task> tasks = new ArrayList<>();
 //        tasks.add(new Task(1, "Buy milk"));
 //        tasks.add(new Task(2, "Write report"));

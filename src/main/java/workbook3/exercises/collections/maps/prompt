@@ -1,0 +1,13 @@
+In this exercise you will create a product inventory application similar to the
+previous one that you created. This time you will manage the inventory with a
+Map instead of with an ArrayList.
+EXERCISE 1
+Create a new Java application SearchInventoryMap.  Write the code for the
+application that was demonstrated in the previous pages.
+Add a loadInventory() method to load all of the products from the
+Inventory.csv file. Create a product from each line and add it to a Map. Use
+the product name as the map key so that users can search for products by name.
+Test the application.
+BONUS:  Write code to let the user look up more than one product.  After the
+program displays the results of the search, ask the user "Do you want to search
+again?".  Keep repeating the search as long as they answer yes to the question.

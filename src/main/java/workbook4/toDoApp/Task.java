@@ -40,7 +40,8 @@ public class Task {
     public String toString() {
         // TODO: return "1. [ ] Buy milk", or "2. [x] Write report" when completed
         return id + ". [" + (completed ? "x" : " ") + "] " + description;
-        // (completed ? "x" : " ") is a ternary operator; same as (If completed is true, use "x") its like a compact if/else
+        //structure : condition ? valueIfTrue : valueIfFalse; it's like a compact if/else
+        // (completed ? "x" : " ") is a ternary operator; same as (If completed is true, use "x")
         // : " " - is telling it to fill with a space if not completed
     }
 }

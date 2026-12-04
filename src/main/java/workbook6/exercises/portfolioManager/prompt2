@@ -1,0 +1,61 @@
+Part 1
+Add a Portfolio class as noted below:
+The getValue() method should return the net value of all assets.
+The getMostValuable() method should return the asset that has the highest
+value.
+The getLeastValuable() method should return the asset that has the lowest
+value, possibly a credit card with the highest balance.
+
+Bonus
+Modify the main method of your application to prompt users to add new assets to their
+portfolio. The application should prompt the user for the type of asset and all of its
+values
+Part 2
+1.
+2.
+Ensure all your changes are committed and pushed to GitHub
+Send your repository URL to your Instructor
+
+EXERCISE 3
+Create a new project named working-with-interfaces.
+Rather than define an interface in this application, you will implement a Java interface in
+a custom class.
+The interface we are interested in is Comparable.  It has one method:
+int compareTo(T o);
+Thanks to the compareTo method of the Comparable interface, Java can compare
+one custom class to another. This is necessary if you want to sort a list of objects (such
+as a List<Person>)
+You can read the documentation on it here:
+https://docs.oracle.com/en/java/javase/17/docs/api/java.bas
+e/java/lang/Comparable.html
+The Comparable interface is implemented by user-defined Java classes when you
+want to be able to sort collections containing that type of object.
+See the following for hints:
+https://beginnersbook.com/2017/08/comparable-interface-in
+java-with-example/
+In this exercise, you will build a Java application that defines a class named Person.
+A Person object has a firstName, a lastName, and an age.
+In the main(), you will build an ArrayList of Person objects similar to that below:
+List<Person> myFamily = new ArrayList<Person>();
+myFamily.add( new Person("Dana", "Wyatt", 63) );
+myFamily.add( new Person("Zachary", "Westly", 31) );
+myFamily.add( new Person("Elisha", "Aslan", 14) );
+myFamily.add( new Person("Ian", "Auston", 16) );
+myFamily.add( new Person("Zephaniah", "Hughes", 9) );
+myFamily.add( new Person("Ezra", "Aiden", 17) );
+
+You want to sort the list by last name and display the results. Try to use the built in
+sort method.
+Collections.sort(myFamily);
+Did it work?
+How would Java know how to compare one person to another, or that the lastName
+property should be used for sorting? It doesn't.
+In order to sort, your Person class needs to implement the Comparable interface
+and add code to the compareTo method.
+Write code to implement the Comparable interface then try to sort and display your
+list of people again.
+
+BONUS:
+If two people have the same last name, sort by first name.
+What if there are two people with the same first and last name? Could you also sort by
+Age?

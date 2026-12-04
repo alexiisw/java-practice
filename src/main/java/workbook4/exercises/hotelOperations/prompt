@@ -1,0 +1,19 @@
+You will create unit tests for your Hotel application. Consider what actions each of the
+methods completes and think about how you would use an assertion to verify each
+action.
+RoomTest
+Create a RoomTest unit test class to test the methods of the Room class. Write tests
+for the following functions:
+checkIn() // room should be occupied and dirty
+checkOut()
+cleanRoom()
+How many tests should you write?
+Should you be able to check in a room, if it is already occupied?
+What if it is dirty?
+Should housekeeping be able to clean the room if it is occupied?
+EmployeeTest
+Create an EmployeeTest class to test the punchIn and punchOut methods of the
+Employee class. Verify that when an employee punches out, their time is calculated
+correctly. Note: This won't work for the methods with the LocalDateTime usage.
+punchIn(int time)
+punchOut(int time)

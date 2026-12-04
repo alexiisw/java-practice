@@ -1,0 +1,31 @@
+EXERCISE 1
+In this exercise work together in a small group to modify a class diagram for an asset
+portfolio application. A portfolio is made up of one or more FixedAssets.
+Use a diagramming tool of your choice
+drawio.com (free)
+lucidchart.com (free version)
+visual-paradigm.com (free version)
+figma.com (free version)
+Currently the portfolio is only made up of fixed assets such as jewelry or houses.
+The application is able to calculate the total value of all assets in the portfolio.
+
+Part 1
+We now also want the ability to include our more liquid accounts into our portfolio so
+that we can have a better estimation of what our actual net worth is.
+This means that you should include a BankAccount class that has both withdraw
+and deposit methods. We also need to include debt.
+
+A CreditCard class would include charge and pay.
+NOTE: Liquid accounts are different than assets, because the value of BankAccount
+and CreditCard will change frequently, whereas fixed asset values do not. Fixed
+assets should NOT include withdraw, deposit, charge or pay methods. The
+BankAccount and CreditCard classes should not extend the Asset class.
+You will need to create a new interface named Valuable. Ensure that the Valuable
+interface defines the getValue() method.
+Also, consider what changes you will need to make to your Portfolio class so that
+your list of valuables includes your new classes.
+
+Part 2
+Create a folder in the workbook-6 directory named assets-diagrams.
+Export your diagram as a pdf (or save one or more screenshots of your diagram) to the
+assets-diagrams folder.

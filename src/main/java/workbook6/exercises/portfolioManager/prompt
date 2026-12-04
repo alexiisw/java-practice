@@ -1,0 +1,23 @@
+Part 1
+Create a new Java application in the workbook-6 folder named portfolio
+manager.
+Add the main application code to the com.pluralsight package but also create a
+com.pluralsight.finance package. You will create all classes related to finance
+in that package
+Create all of the classes that you designed in your Module 1 exercise except for the
+Portfolio class. You will create the Portfolio class in a later Exercise.
+Your diagram should have included something similar to the following classes.
+
+Part 2
+Create a new class named FinanceApplication and add the static void
+main method.
+Add the following code to the main method.
+BankAccount account1 = new BankAccount(123, "Pam", new BigDecimal("12500"));
+Valuable account2 = new BankAccount(456, "Gary", new BigDecimal("1500"));
+// try to deposit money into both accounts
+account1.deposit(100);
+account2.deposit(100);
+Did the deposit work for both accounts? Why or why not?
+What methods are available for account1?
+What methods are available for account2?
+Why?

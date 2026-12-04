@@ -1,0 +1,47 @@
+Create a new Java application named static-classes. The purpose of this exercise
+is to create a class that only has static methods.
+
+In essence the class will be a name formatting factory. This class acts as a library of
+functions that are used to standardize the way a name should be formatted.
+
+In our scenario a name can have the following components (FirstName and
+LastName are required, all other parts are optional):
+Prefix:
+FirstName
+MiddleName
+LastName
+Suffix:
+Mr., Mrs., Ms., Dr. etc
+PhD, Jr, III etc
+
+The standard formats that we require for all names must match this pattern:
+LastName, Prefix FirstName MiddleName, Suffix
+Johnson, Dr. Mel B, PhD
+Johnson, Mel B, PhD
+Johnson, Mel
+
+
+
+Exercise - Static Classes
+NameFormatter
+Create a new class called NameFormatter. Ensure that the constructor is private.
+Write the following static methods to return a formatted name in the standard format.
+public static String format(String firstName,
+                            String lastName)
+
+public static String format(String prefix,
+                            String firstName,
+                            String middleName,
+                            String lastName,
+                            String suffix)
+
+public static String format(String fullName)
+HINT: Begin with the easiest methods first.
+You should assume that an incoming fullName will always come formatted in this
+order:
+
+Prefix FirstName MiddleName LastName, Suffix
+Dr. Mel B Johnson, PhD
+Mel B Johnson, PhD
+Mel Johnson
+Create unit tests to test the methods with a few different variations of names.

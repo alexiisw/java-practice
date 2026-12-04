@@ -1,0 +1,23 @@
+Create a new Java application called money-math. Create a git repository and commit as
+you work. In main(), you will increase 3 different decimal values and review the
+results side by side.
+1. Create 3 variables, a float, a double, and a BigDecimal. Initialize at 0.
+i. Note: Use BigDecimal.ZERO for the BigDecimal
+2. Create a loop that iterates 10 times
+i. Increase each variable by ten cents each iteration.
+ii. Print each variable on one line inside of the loop
+iii. Compare and review, are they the same? Do they differ?
+3. After your loop, set the variable's values back to 0
+4. Create a second loop with 1000 iterations
+i. Increase each variable by 19.99
+ii. This time, print each variable on one line after the loop
+iii. Compare and review, are they the same? Do they differ?
+5. Now, compare each variable to each other.
+i. Does the float compare with the double? How does the double compare
+with the BigDecimal?
+ii. Why not?
+Questions to answer: - - -
+How many cents is the float off after 1000 iterations?
+Why does the BigDecimal print 1.00 and not 1?
+What happens if you call .add(); without assigning the result back to your
+variable?
